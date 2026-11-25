@@ -28,6 +28,83 @@ function Ticker({ variant }) {
   );
 }
 
+const WORDMARK = '29th Media'.split('');
+
+// Giant footer wordmark: letters rise from the baseline one after another when it scrolls into view.
+function Wordmark() {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !('IntersectionObserver' in window)) {
+      el?.classList.add('is-in');
+      return undefined;
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        el.classList.add('is-in');
+        observer.disconnect();
+      }
+    }, { threshold: 0.25 });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // Hovering sends a ripple through the letters, centred on the pointer.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const letters = [...el.querySelectorAll('.wordmark-letter')];
+    let pointerX = null;
+    let frame = 0;
+
+    const tick = (time) => {
+      const rect = el.getBoundingClientRect();
+      const amp = rect.width * 0.035;
+      const sigma = rect.width * 0.2;
+      letters.forEach((letter, i) => {
+        const box = letter.getBoundingClientRect();
+        const dist = box.left + box.width / 2 - pointerX;
+        const envelope = Math.exp(-((dist / sigma) ** 2));
+        const wave = Math.sin(time / 380 - dist / (rect.width * 0.07));
+        letter.style.setProperty('--wave', (amp * envelope * (0.55 + 0.45 * wave)).toFixed(2));
+      });
+      frame = requestAnimationFrame(tick);
+    };
+
+    const onMove = (event) => {
+      pointerX = event.clientX;
+      if (!frame) frame = requestAnimationFrame(tick);
+    };
+    const onLeave = () => {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      letters.forEach((letter) => letter.style.setProperty('--wave', 0));
+    };
+
+    el.addEventListener('pointermove', onMove);
+    el.addEventListener('pointerleave', onLeave);
+    return () => {
+      cancelAnimationFrame(frame);
+      el.removeEventListener('pointermove', onMove);
+      el.removeEventListener('pointerleave', onLeave);
+    };
+  }, []);
+
+  return (
+    <div className="footer-wordmark" ref={ref} role="img" aria-label="29th Media">
+      <div className="wordmark-glow" aria-hidden="true" />
+      <div className="wordmark-letters" aria-hidden="true">
+        {WORDMARK.map((char, i) => (
+          char === ' '
+            ? <span className="wordmark-space" key={i} />
+            : <span className="wordmark-letter" key={i} style={{ '--i': i }}>{char}</span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function Footer() {
   const [email, setEmail] = useState('');
   const [thanks, setThanks] = useState(false);
@@ -145,9 +222,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="footer-wordmark" aria-hidden="true">
-        <span>29th Me...</span>
-      </div>
+      <Wordmark />
     </footer>
   );
 }
