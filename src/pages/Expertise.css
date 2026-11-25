@@ -1,0 +1,115 @@
+/* Expertise page. Shared pieces (navbar, buttons, footer) come from styles.css. */
+
+.js .ex-reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+.js .ex-reveal.is-visible { opacity: 1; transform: none; }
+
+/* Hero */
+.page-shell.ex-shell { min-height: 0; }
+.ex-hero { position: relative; text-align: center; padding: 100px 20px 120px; }
+.ex-hero .hero-orbit.orbit-one { top: 40px; }
+.ex-hero .hero-orbit.orbit-two { top: 115px; }
+.ex-badge {
+  position: relative; z-index: 2; display: inline-flex; align-items: center; min-height: 35px; padding: 0 14px;
+  border: 1px solid rgba(245,131,33,.72); border-radius: 999px; background: rgba(245,131,33,.055);
+  color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: -.02em;
+}
+.ex-hero h1 {
+  position: relative; z-index: 2; max-width: 1000px; margin: 28px auto 22px;
+  font-size: clamp(44px, 6vw, 92px); line-height: 1.06; letter-spacing: -.06em; font-weight: 700;
+}
+.ex-hero .hero-copy { max-width: 520px; margin: 0 auto; line-height: 1.5; }
+
+/* Services */
+.ex-services { background: #fff; color: #101112; padding: clamp(70px, 7vw, 130px) clamp(20px, 3vw, 64px); }
+.ex-services > * { max-width: 1440px; margin-inline: auto; }
+.ex-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: clamp(36px, 3.5vw, 60px); }
+.ex-head h2 { margin: 20px 0 0; font-size: clamp(42px, 5vw, 84px); line-height: 1.06; letter-spacing: -.065em; font-weight: 500; }
+.ex-head-copy { max-width: 380px; margin: 0; color: #777; font-size: clamp(15px, 1.15vw, 19px); line-height: 1.5; }
+.ex-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.ex-pill {
+  padding: 11px 20px; border: 1.5px solid #dcdcd8; border-radius: 999px; background: #fff; color: #2a2f2f;
+  font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.ex-pill:hover { border-color: #101515; }
+.ex-pill.is-active { background: #101515; border-color: #101515; color: var(--accent); }
+.ex-pill:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.ex-status { min-height: 20px; margin-top: 18px; margin-bottom: 20px; color: #858b8b; font-size: 14px; }
+
+.ex-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.4vw, 24px); }
+.ex-card {
+  display: flex; flex-direction: column; min-height: 360px; padding: clamp(24px, 2.2vw, 36px); border-radius: 22px; background: #f3f3f1; outline: none;
+  transition: background .35s ease, color .35s ease, transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.js .ex-card.ex-reveal.is-visible { transition: background .35s ease, color .35s ease, transform .45s cubic-bezier(.2,.8,.2,1), opacity .7s ease; }
+.ex-card[hidden] { display: none; }
+.ex-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+.ex-num { color: #9a9a9a; font-size: 15px; font-weight: 600; transition: color .35s ease; }
+.ex-tag { padding: 6px 12px; border-radius: 999px; background: #fff; color: #444; font-size: 12px; font-weight: 600; transition: background .35s ease, color .35s ease; }
+.ex-card h3 { margin: 0 0 12px; font-size: clamp(24px, 2vw, 32px); line-height: 1.1; letter-spacing: -.05em; font-weight: 500; }
+.ex-card p { margin: 0 0 22px; color: #777; font-size: 15px; line-height: 1.55; transition: color .35s ease; }
+.ex-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; padding: 0; list-style: none; }
+.ex-list li { padding: 6px 12px; border: 1px solid #d8d8d4; border-radius: 999px; color: #555; font-size: 12.5px; font-weight: 500; transition: border-color .35s ease, color .35s ease; }
+.ex-link { margin-top: auto; align-self: flex-start; color: inherit; font-size: 15px; font-weight: 600; text-decoration: none; }
+.ex-link span { display: inline-block; transition: transform .25s ease; }
+.ex-link:hover span { transform: translateX(4px); }
+.ex-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+
+.ex-card:hover, .ex-card:focus-visible, .ex-card:focus-within { background: #101515; color: #f7f8f7; transform: translateY(-6px); }
+.ex-card:hover .ex-num, .ex-card:focus-visible .ex-num, .ex-card:focus-within .ex-num { color: var(--accent); }
+.ex-card:hover .ex-tag, .ex-card:focus-visible .ex-tag, .ex-card:focus-within .ex-tag { background: var(--accent); color: #101510; }
+.ex-card:hover p, .ex-card:focus-visible p, .ex-card:focus-within p { color: #aab1b0; }
+.ex-card:hover .ex-list li, .ex-card:focus-visible .ex-list li, .ex-card:focus-within .ex-list li { border-color: rgba(255,255,255,.2); color: #d4d9d8; }
+.ex-card:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+
+/* Approach */
+.ex-approach {
+  display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 6vw, 120px); align-items: start;
+  padding: clamp(76px, 7vw, 130px) clamp(20px, 3vw, 64px); background: #080d0d; color: #f7f8f7;
+}
+.ex-approach-copy { position: sticky; top: 40px; }
+.ex-kicker { margin: 0 0 18px; color: var(--accent); font-size: 14px; font-weight: 600; }
+.ex-approach h2 { margin: 0 0 24px; font-size: clamp(42px, 5vw, 84px); line-height: 1.06; letter-spacing: -.065em; font-weight: 500; }
+.ex-approach-copy > p:not(.ex-kicker) { max-width: 440px; margin: 0 0 34px; color: #8d9594; font-size: clamp(15px, 1.15vw, 19px); line-height: 1.55; }
+.ex-steps { margin: 0; padding: 0; list-style: none; }
+.ex-step { display: grid; grid-template-columns: clamp(70px, 7vw, 110px) minmax(0, 1fr); gap: 16px; padding: clamp(24px, 2.4vw, 40px) 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+.ex-step:first-child { padding-top: 0; }
+.ex-step-num { color: var(--accent); font-size: clamp(26px, 2.6vw, 44px); font-weight: 500; letter-spacing: -.05em; line-height: 1; }
+.ex-step h3 { margin: 0 0 10px; font-size: clamp(22px, 2vw, 34px); font-weight: 500; letter-spacing: -.045em; line-height: 1.1; }
+.ex-step p { margin: 0; max-width: 520px; color: #858e8d; font-size: clamp(15px, 1.1vw, 19px); line-height: 1.5; }
+
+/* CTA */
+.ex-cta { padding: 0 clamp(20px, 3vw, 64px) clamp(76px, 7vw, 120px); background: #080d0d; }
+.ex-cta-card { max-width: 1440px; margin: 0 auto; padding: clamp(44px, 6vw, 100px) clamp(24px, 5vw, 90px); border-radius: 28px; background: var(--accent); color: #101510; text-align: center; }
+.ex-cta-card h2 { margin: 0 0 16px; font-size: clamp(36px, 4.6vw, 72px); line-height: 1.05; letter-spacing: -.065em; font-weight: 600; }
+.ex-cta-card p { margin: 0 auto 32px; max-width: 460px; color: #56412f; font-size: clamp(15px, 1.2vw, 20px); line-height: 1.5; }
+.ex-cta-button { height: 56px; padding: 0 26px; background: #080d0d; color: #f7f8f7; font-size: 17px; border-radius: 12px; transition: transform .2s ease, background .2s ease; }
+.ex-cta-button:hover { transform: translateY(-2px); background: #1b2222; }
+
+@media (max-width: 1050px) {
+  .ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ex-approach { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
+  .ex-approach-copy { position: static; }
+}
+
+@media (max-width: 700px) {
+  .ex-hero { padding: 80px 17px 80px; }
+  .ex-hero h1 { font-size: clamp(40px, 10.5vw, 58px); letter-spacing: -.05em; margin-top: 24px; }
+  .ex-services { padding: 64px 16px; }
+  .ex-head { display: block; }
+  .ex-head-copy { margin-top: 20px; }
+  .ex-pills { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 0 16px 6px; scrollbar-width: none; }
+  .ex-pills::-webkit-scrollbar { display: none; }
+  .ex-pill { flex: 0 0 auto; }
+  .ex-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .ex-card { min-height: 0; border-radius: 18px; }
+  .ex-card-top { margin-bottom: 26px; }
+  .ex-approach { padding: 72px 20px; }
+  .ex-step { grid-template-columns: 60px minmax(0, 1fr); }
+  .ex-cta { padding: 0 16px 64px; }
+  .ex-cta-card { border-radius: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .ex-reveal { opacity: 1; transform: none; transition: none; }
+  .ex-card, .ex-link span { transition: none; }
+}

@@ -1,0 +1,122 @@
+/* Contact page. Shared pieces (navbar, buttons, footer) come from styles.css. */
+
+
+/* Scroll reveal (only when JS runs) */
+.js .ct-reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+.js .ct-reveal.is-visible { opacity: 1; transform: none; }
+
+/* Hero */
+.page-shell.ct-shell { min-height: 0; }
+.ct-hero { position: relative; text-align: center; padding: 100px 20px 120px; }
+.ct-hero .hero-orbit.orbit-one { top: 40px; }
+.ct-hero .hero-orbit.orbit-two { top: 115px; }
+.ct-pill {
+  position: relative; z-index: 2; display: inline-flex; align-items: center; min-height: 35px; padding: 0 14px;
+  border: 1px solid rgba(245,131,33,.72); border-radius: 999px; background: rgba(245,131,33,.055);
+  color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: -.02em;
+}
+.ct-hero h1 {
+  position: relative; z-index: 2; max-width: 1000px; margin: 28px auto 22px;
+  font-size: clamp(44px, 6vw, 92px); line-height: 1.06; letter-spacing: -.06em; font-weight: 700;
+}
+.ct-hero .hero-copy { max-width: 500px; margin: 0 auto; line-height: 1.5; }
+
+/* Main: info + form */
+.ct-main { background: #fff; color: #101112; padding: clamp(70px, 6vw, 110px) clamp(20px, 3vw, 64px); }
+.ct-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 5vw, 100px); max-width: 1440px; margin: 0 auto; align-items: start; }
+
+.ct-info { position: sticky; top: 40px; }
+.ct-info h2 { margin: 18px 0 18px; font-size: clamp(36px, 4vw, 64px); line-height: 1.05; letter-spacing: -.06em; font-weight: 500; }
+.ct-info-copy { margin: 0 0 40px; max-width: 420px; color: #777; font-size: clamp(15px, 1.15vw, 19px); line-height: 1.5; }
+.ct-info-list { display: grid; gap: 14px; margin: 0 0 32px; padding: 0; list-style: none; }
+.ct-info-list li { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 18px; background: #f3f3f1; }
+.ct-icon { display: grid; place-items: center; flex: 0 0 46px; height: 46px; border-radius: 14px; background: #101515; }
+.ct-icon svg { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ct-info-label { display: block; margin-bottom: 3px; color: #858b8b; font-size: 13px; }
+.ct-info-list a, .ct-info-list li span:not(.ct-icon):not(.ct-info-label) { color: #101112; font-size: 16px; font-weight: 500; text-decoration: none; }
+.ct-info-list a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s ease; }
+.ct-info-list a:hover { background-size: 100% 1.5px; }
+.ct-response { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: #101515; color: #cfd5d4; font-size: 14px; }
+.ct-response strong { color: #fff; font-weight: 600; }
+.ct-response i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(245,133,35,.18); }
+
+/* Form */
+.ct-form-card { padding: clamp(26px, 3.5vw, 56px); border-radius: 26px; background: #f3f3f1; }
+.ct-form-card h2 { margin: 0 0 30px; font-size: clamp(26px, 2.4vw, 40px); letter-spacing: -.05em; font-weight: 500; }
+.ct-form { display: grid; gap: 22px; }
+.ct-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.ct-field { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; min-width: 0; }
+.ct-field label, .ct-services legend { padding: 0; color: #2a2f2f; font-size: 14px; font-weight: 600; }
+.ct-optional { color: #9a9f9f; font-weight: 400; }
+.ct-field input[type="text"], .ct-field input[type="email"], .ct-field select, .ct-field textarea {
+  width: 100%; padding: 15px 16px; border: 1.5px solid transparent; border-radius: 13px; background: #fff; color: #101112;
+  font: inherit; font-size: 15px; transition: border-color .2s ease, box-shadow .2s ease;
+}
+.ct-field textarea { resize: vertical; min-height: 130px; line-height: 1.5; }
+.ct-field select { appearance: none; cursor: pointer; padding-right: 44px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23101112' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+.ct-field ::placeholder { color: #a3a8a8; }
+.ct-field input:focus, .ct-field select:focus, .ct-field textarea:focus { outline: none; border-color: #101515; box-shadow: 0 0 0 4px rgba(245,133,35,.55); }
+.ct-field.has-error input, .ct-field.has-error textarea { border-color: #d6453d; }
+.ct-error { min-height: 0; color: #c23a32; font-size: 13px; }
+
+.ct-services { gap: 12px; }
+.ct-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.ct-chip { position: relative; cursor: pointer; }
+.ct-chip input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.ct-chip span { display: inline-block; padding: 10px 16px; border: 1.5px solid #dcdcd8; border-radius: 999px; background: #fff; color: #2a2f2f; font-size: 14px; font-weight: 500; transition: background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease; }
+.ct-chip:hover span { border-color: #101515; }
+.ct-chip input:checked + span { background: #101515; border-color: #101515; color: var(--accent); }
+.ct-chip input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.ct-submit-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 6px; }
+.ct-submit { border: 0; cursor: pointer; font-family: inherit; }
+.ct-submit[disabled] { opacity: .6; cursor: progress; }
+.ct-form-status { margin: 0; font-size: 14px; color: #624d3b; }
+.ct-form-status.is-error { color: #c23a32; }
+
+/* FAQ */
+.ct-faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 120px); align-items: start; padding: clamp(76px, 7vw, 130px) clamp(20px, 3vw, 64px); background: #080d0d; color: #f7f8f7; }
+.ct-faq > * { max-width: none; }
+.ct-faq-head { position: sticky; top: 40px; }
+.ct-kicker { margin: 0 0 18px; color: var(--accent); font-size: 14px; font-weight: 600; }
+.ct-faq-head h2 { margin: 0; font-size: clamp(42px, 5vw, 84px); line-height: 1.06; letter-spacing: -.065em; font-weight: 500; }
+.ct-faq-item { border-bottom: 1px solid rgba(255,255,255,.1); }
+.ct-faq-item:first-child { border-top: 1px solid rgba(255,255,255,.1); }
+.ct-faq-item h3 { margin: 0; }
+.ct-faq-trigger { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; padding: 28px 0; border: 0; background: none; color: inherit; font: inherit; font-size: clamp(19px, 1.7vw, 28px); font-weight: 500; letter-spacing: -.04em; text-align: left; cursor: pointer; transition: color .2s ease; }
+.ct-faq-trigger:hover { color: var(--accent); }
+.ct-faq-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
+.ct-faq-plus { position: relative; flex: 0 0 34px; height: 34px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.25); transition: background .25s ease, border-color .25s ease, transform .35s ease; }
+.ct-faq-plus::before, .ct-faq-plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.8px; background: currentColor; transform: translate(-50%, -50%); transition: transform .3s ease; }
+.ct-faq-plus::after { transform: translate(-50%, -50%) rotate(90deg); }
+.ct-faq-item.is-open .ct-faq-plus { background: var(--accent); border-color: var(--accent); color: #101510; transform: rotate(180deg); }
+.ct-faq-item.is-open .ct-faq-plus::after { transform: translate(-50%, -50%) rotate(0deg); }
+.ct-faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s ease; }
+.ct-faq-panel > div { overflow: hidden; }
+.ct-faq-item.is-open .ct-faq-panel { grid-template-rows: 1fr; }
+.ct-faq-panel p { margin: 0; padding: 0 60px 30px 0; max-width: 620px; color: #8d9594; font-size: clamp(15px, 1.15vw, 19px); line-height: 1.55; }
+.ct-faq-panel a { color: var(--accent); }
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .ct-layout, .ct-faq { grid-template-columns: 1fr; }
+  .ct-info, .ct-faq-head { position: static; }
+  .ct-faq { row-gap: 44px; }
+}
+
+/* Phone */
+@media (max-width: 700px) {
+  .ct-hero { padding: 80px 17px 80px; }
+  .ct-hero h1 { font-size: clamp(40px, 10.5vw, 58px); letter-spacing: -.05em; margin-top: 24px; }
+  .ct-main { padding: 64px 16px; }
+  .ct-row { grid-template-columns: 1fr; gap: 22px; }
+  .ct-form-card { border-radius: 20px; padding: 24px 18px; }
+  .ct-faq { padding: 72px 20px; }
+  .ct-faq-panel p { padding-right: 0; }
+  .ct-submit { width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .ct-reveal { opacity: 1; transform: none; transition: none; }
+  .ct-faq-panel, .ct-faq-plus, .ct-faq-plus::before, .ct-faq-plus::after { transition: none; }
+}
