@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import './HeroRotator.css';
 
-const INTERVAL_MS = 7000;
+const INTERVAL_MS = 4000;
 
 // Cycles slowly through hero headline/subtext variants. All variants share one grid cell so the layout never jumps.
 export default function HeroRotator({ variants }) {
