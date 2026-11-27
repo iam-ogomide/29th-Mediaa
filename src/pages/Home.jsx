@@ -13,6 +13,8 @@ import Testimonials from './home/Testimonials.jsx';
 import DemoModal from './home/DemoModal.jsx';
 import './Home.css';
 
+const logoNumbers = [1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25];
+
 export default function Home() {
   usePageTitle('29th Media — Fueling the Next Generation of Brands', 'Powering bold ideas with strategy, creativity and growth.');
 
@@ -45,6 +47,18 @@ export default function Home() {
         <Navbar />
         <Hero demoButtonRef={demoButtonRef} onWatchDemo={() => setDemoOpen(true)} />
       </main>
+
+      <section className="home-logos" aria-label="Brand logos">
+        <div className="home-logos-track">
+          {[0, 1].map((group) => (
+            <div className="home-logos-group" key={group} aria-hidden={group === 1 ? true : undefined}>
+              {logoNumbers.map((number) => (
+                <img key={number} src={`/logos/Artboard ${number}.png`} alt="" loading="lazy" />
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
 
       <AboutSection />
       <WorksSection />

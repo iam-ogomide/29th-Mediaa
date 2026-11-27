@@ -1,5 +1,15 @@
 /* Home page */
 .hero{position:relative;text-align:center;padding:114px 20px 0;min-height:920px}
+.home-logos{position:relative;overflow:hidden;background:#f8f9f8}
+.home-logos-track{display:flex;width:max-content;animation:home-logos-scroll 50s linear infinite}
+.home-logos-group{display:flex;align-items:center;justify-content:space-around;gap:32px;padding-right:32px;flex:none;min-width:100vw}
+.home-logos-group img{display:block;width:150px;height:150px;object-fit:contain}
+@keyframes home-logos-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .home-logos-track{width:100%;animation:none}
+  .home-logos-group{flex-wrap:wrap;justify-content:center;min-width:0;padding-right:0}
+  .home-logos-group[aria-hidden="true"]{display:none}
+}
 .announcement{display:inline-flex;align-items:center;gap:13px;border-radius:30px;padding:8px 14px 8px 7px;background:#1b2020;color:#f0f2f1;text-decoration:none;font-size:15px;position:relative;z-index:2}
 .announcement span{background:#fff;color:#151919;border-radius:20px;padding:7px 12px;font-size:13px;font-weight:700}
 .announcement b{font-size:18px;font-weight:400;margin-left:1px}
