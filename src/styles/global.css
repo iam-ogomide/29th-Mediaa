@@ -3,6 +3,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#080d0d;color:var(--white);font-family:'DM Sans',Arial,sans-serif;min-height:100vh}
+.js .fade-reveal{opacity:0;transition:opacity .8s ease}
+.js .fade-reveal.is-visible,.js .fade-reveal:focus-within{opacity:1}
+@media (prefers-reduced-motion:reduce){.js .fade-reveal{opacity:1;transition:none}}
 .whatsapp-icon{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:5;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.3);pointer-events:none}
 .whatsapp-icon svg{width:30px;height:30px}
 .page-shell{position:relative;isolation:isolate;min-height:100vh;max-width:1500px;margin:0 auto;overflow:hidden;background:radial-gradient(ellipse at 50% 52%,rgba(24,34,31,.23),transparent 45%),#080d0d}

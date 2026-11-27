@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { REVIEWS, PALETTES } from '../../data/testimonials.js';
+import Reveal from '../../components/Reveal.jsx';
 
 const pad = (value) => String(value).padStart(2, '0');
 
@@ -112,11 +113,11 @@ export default function Testimonials() {
 
   return (
     <section className="testimonials-section" id="testimonials" aria-labelledby="testimonials-title">
-      <header className="testimonial-intro">
+      <Reveal as="header" className="testimonial-intro fade-reveal">
         <p className="testimonial-eyebrow">What people say</p>
         <h2 id="testimonials-title">Real People, Real<br className="testimonial-desktop-break" /> Results Feedback</h2>
         <p>See what our users are truly accomplishing with honest, project-based reviews.</p>
-      </header>
+      </Reveal>
 
       <div
         className="testimonial-stack-wrap"

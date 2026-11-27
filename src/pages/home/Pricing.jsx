@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import Reveal from '../../components/Reveal.jsx';
 
 export default function Pricing() {
   const [toast, setToast] = useState({ show: false, text: '' });
@@ -15,7 +16,7 @@ export default function Pricing() {
   return (
     <section className="pricing-section" id="pricing" aria-labelledby="pricing-title">
       <div className="backdrop-word" aria-hidden="true">PRICING</div>
-      <header className="hero pricing-hero">
+      <Reveal as="header" className="hero pricing-hero fade-reveal">
         <span className="eyebrow">Our Plans</span>
         <h2 id="pricing-title">
           Pricing and Plans
@@ -27,9 +28,9 @@ export default function Pricing() {
           <br className="desktop-break" />
           {" "}unique needs and budget of your team
         </p>
-      </header>
+      </Reveal>
       <section className="plans" aria-label="Pricing plans">
-        <article className="plan-card">
+        <Reveal as="article" className="plan-card fade-reveal">
           <div className="card-top">
             <div className="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 28 28">
@@ -98,8 +99,8 @@ export default function Pricing() {
               Basic content creation plan
             </li>
           </ul>
-        </article>
-        <article className="plan-card featured">
+        </Reveal>
+        <Reveal as="article" className="plan-card featured fade-reveal" delay={100}>
           <div className="card-top">
             <div className="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 28 28">
@@ -171,8 +172,8 @@ export default function Pricing() {
               Custom 5 landing page creation
             </li>
           </ul>
-        </article>
-        <article className="plan-card">
+        </Reveal>
+        <Reveal as="article" className="plan-card fade-reveal" delay={200}>
           <div className="card-top">
             <div className="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 28 28">
@@ -241,7 +242,7 @@ export default function Pricing() {
               Full marketing automation setup
             </li>
           </ul>
-        </article>
+        </Reveal>
       </section>
       <div className={`toast${toast.show ? ' show' : ''}`} role="status" aria-live="polite">{toast.text}</div>
     </section>

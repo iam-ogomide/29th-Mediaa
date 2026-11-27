@@ -830,6 +830,8 @@
       background: var(--card);
       overflow: hidden;
       transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.js .pricing-section .plan-card.fade-reveal { transition: opacity .8s ease, transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+@media (prefers-reduced-motion: reduce) { .js .pricing-section .plan-card.fade-reveal { transition: none; } }
 .pricing-section .plan-card:hover { transform: translateY(-5px);
       background:
         radial-gradient(ellipse 90% 47% at 50% 105%, rgba(244,130,30,.72) 0%, rgba(183,118,65,.38) 35%, rgba(17,22,22,0) 82%),

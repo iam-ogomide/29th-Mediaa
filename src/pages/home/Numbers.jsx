@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Reveal from '../../components/Reveal.jsx';
 
 const MAX_DRAG_X = 105;
 const MAX_DRAG_Y = 58;
@@ -49,7 +50,7 @@ function DriftPill({ className, children, ...rest }) {
 export default function Numbers() {
   return (
     <section className="numbers-section" id="results" aria-labelledby="numbers-title">
-      <div className="numbers-heading-row">
+      <Reveal className="numbers-heading-row fade-reveal">
         <h2 id="numbers-title">
           The Numbers
           <br />
@@ -66,29 +67,29 @@ export default function Numbers() {
             <span aria-hidden="true">→</span>
           </a>
         </div>
-      </div>
+      </Reveal>
       <div className="numbers-stats" aria-label="29th Media results">
-        <article className="number-card number-card-primary">
+        <Reveal as="article" className="number-card number-card-primary fade-reveal">
           <div className="number-value">
             <strong>500k</strong>
             <span>Users</span>
           </div>
           <p>We offer flexible, custom-fit plans designed to meet the unique needs and budget of your team</p>
-        </article>
-        <article className="number-card number-card-light">
+        </Reveal>
+        <Reveal as="article" className="number-card number-card-light fade-reveal" delay={100}>
           <div className="number-value">
             <strong>98</strong>
             <span className="number-suffix">%</span>
           </div>
           <p>Our commitment to quality shines through near 98.05%</p>
-        </article>
-        <article className="number-card number-card-dark">
+        </Reveal>
+        <Reveal as="article" className="number-card number-card-dark fade-reveal" delay={200}>
           <div className="number-value">
             <strong>23</strong>
             <span className="number-suffix">K</span>
           </div>
           <p>Organic growth brings in twenty-three thousand signup</p>
-        </article>
+        </Reveal>
       </div>
       <div className="pill-playground" aria-label="Draggable brand values. Drag a pill a short distance and release it to return it to its place.">
         <DriftPill className="drift-pill pill-strategic" aria-label="Drag Strategic Agency pill">Strategic Agency</DriftPill>

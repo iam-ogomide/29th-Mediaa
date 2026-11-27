@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import HeroRotator from '../components/HeroRotator.jsx';
+import Reveal from '../components/Reveal.jsx';
 import usePageTitle from '../hooks/usePageTitle.js';
 import { POSTS, BLOG_CATEGORIES } from '../data/posts.js';
 import './Blog.css';
@@ -178,31 +179,31 @@ export default function Blog() {
       </main>
 
       <section className="bl-recent" aria-labelledby="recent-title">
-        <h2 id="recent-title">Recent blog posts</h2>
+        <Reveal as="h2" className="fade-reveal" id="recent-title">Recent blog posts</Reveal>
         <div className="bl-recent-grid">
-          <article className="bl-feature">
+          <Reveal as="article" className="bl-feature fade-reveal">
             <Cover post={first} />
             <Meta post={first} />
             <h3><Open post={first} /></h3>
             <p>{first.excerpt}</p>
-          </article>
+          </Reveal>
           <div className="bl-minis">
             {[second, third].map((post) => (
-              <article className="bl-mini" key={post.id}>
+              <Reveal as="article" className="bl-mini fade-reveal" key={post.id}>
                 <Cover post={post} />
                 <div>
                   <div className="bl-meta"><span>{fmtDate(post.date)}</span><i aria-hidden="true"></i><span>{post.readTime} min read</span></div>
                   <h3><Open post={post} /></h3>
                   <p>{post.excerpt}</p>
                 </div>
-              </article>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section className="bl-all" id="articles" aria-labelledby="all-title">
-        <h2 id="all-title">29th Media Blog</h2>
+        <Reveal as="h2" className="fade-reveal" id="all-title">29th Media Blog</Reveal>
 
         <div className="bl-toolbar">
           <div className="bl-pills" role="group" aria-label="Filter articles by topic">
@@ -261,11 +262,11 @@ export default function Blog() {
       </section>
 
       <section className="bl-cta" aria-labelledby="bl-cta-title">
-        <div className="bl-cta-card">
+        <Reveal className="bl-cta-card fade-reveal">
           <h2 id="bl-cta-title">Want results like these?</h2>
           <p>Tell us about your project and we will reply within one business day.</p>
           <Link className="button bl-cta-button" to="/contact">Talk to Us <span aria-hidden="true">→</span></Link>
-        </div>
+        </Reveal>
       </section>
 
       <Footer />

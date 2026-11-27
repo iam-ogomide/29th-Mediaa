@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Reveal from '../../components/Reveal.jsx';
 
 // Hover on desktop, tap on touch screens, focus for keyboard users.
 const supportsHover = () => window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -21,7 +22,7 @@ export default function Services() {
 
   return (
     <section className="services-section" id="services" aria-labelledby="services-title">
-      <div className="services-heading-row">
+      <Reveal className="services-heading-row fade-reveal">
         <h2 id="services-title">
           Solutions Tailored
           <br />
@@ -38,8 +39,8 @@ export default function Services() {
             <span>→</span>
           </a>
         </div>
-      </div>
-      <div className="services-cards" aria-label="29th Media marketing services">
+      </Reveal>
+      <Reveal className="services-cards fade-reveal" aria-label="29th Media marketing services">
         <article className="service-card" tabIndex={0} aria-label="Content Marketing. Create and distribute valuable content to attract and engage." {...cardProps(0)}>
           <span className="service-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32">
@@ -95,7 +96,7 @@ export default function Services() {
           </h3>
           <p>Create and distribute valuable content to attract and engage</p>
         </article>
-      </div>
+      </Reveal>
     </section>
   );
 }

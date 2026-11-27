@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import HeroRotator from '../components/HeroRotator.jsx';
+import Reveal from '../components/Reveal.jsx';
 import usePageTitle from '../hooks/usePageTitle.js';
 import { FAQ_CATEGORIES } from '../data/faqs.jsx';
 import './Faq.css';
@@ -103,7 +104,7 @@ export default function Faq() {
 
           <div className="fq-groups">
             {groups.map((group) => (
-              <section className="fq-group" id={group.id} data-category={group.id} aria-labelledby={`${group.id}-h`} key={group.id}>
+              <Reveal as="section" className="fq-group fade-reveal" id={group.id} data-category={group.id} aria-labelledby={`${group.id}-h`} key={group.id}>
                 <h2 id={`${group.id}-h`}>
                   <span className="fq-count">{String(group.items.length).padStart(2, '0')}</span>
                   {group.title}
@@ -131,7 +132,7 @@ export default function Faq() {
                     </article>
                   );
                 })}
-              </section>
+              </Reveal>
             ))}
 
             {total === 0 && (
@@ -146,11 +147,11 @@ export default function Faq() {
       </section>
 
       <section className="fq-cta" aria-labelledby="fq-cta-title">
-        <div className="fq-cta-card">
+        <Reveal className="fq-cta-card fade-reveal">
           <h2 id="fq-cta-title">Still have questions?</h2>
           <p>Tell us about your project and we will reply within one business day.</p>
           <Link className="button fq-cta-button" to="/contact">Talk to Us <span aria-hidden="true">→</span></Link>
-        </div>
+        </Reveal>
       </section>
 
       <Footer />

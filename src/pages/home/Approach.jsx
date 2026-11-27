@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Reveal from '../../components/Reveal.jsx';
 
 // One item open at a time; clicking the open item closes it.
 export default function Approach() {
@@ -7,7 +8,7 @@ export default function Approach() {
 
   return (
     <section className="approach-section" id="approach" aria-labelledby="approach-title">
-      <div className="approach-copy">
+      <Reveal className="approach-copy fade-reveal">
         <div className="approach-eyebrow">
           <span className="approach-eyebrow-icon" aria-hidden="true">♧</span>
           <span>Business 🌿 Approach</span>
@@ -24,8 +25,8 @@ export default function Approach() {
           View All Services{" "}
           <span aria-hidden="true">⊙</span>
         </a>
-      </div>
-      <div className="approach-accordion" data-accordion>
+      </Reveal>
+      <Reveal className="approach-accordion fade-reveal" data-accordion>
         <article className={`approach-item${open === 0 ? ' is-open' : ''}`}>
           <h3>
             <button type="button" className="approach-trigger" id="approach-trigger-brand" aria-expanded={open === 0} onClick={() => toggle(0)} aria-controls="approach-panel-brand">
@@ -101,7 +102,7 @@ export default function Approach() {
             </div>
           </div>
         </article>
-      </div>
+      </Reveal>
     </section>
   );
 }
