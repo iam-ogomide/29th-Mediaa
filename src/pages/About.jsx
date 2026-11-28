@@ -2,7 +2,6 @@ import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import HeroRotator from '../components/HeroRotator.jsx';
 import Reveal from '../components/Reveal.jsx';
-import CountUp from '../components/CountUp.jsx';
 import usePageTitle from '../hooks/usePageTitle.js';
 import './About.css';
 
@@ -32,7 +31,7 @@ export default function About() {
             Work With Us{" "}
             <span>→</span>
           </a>
-          <a className="button button-dark" href="#team">Meet the Team</a>
+          <a className="button button-dark" href="#team">Explore Our Expertise</a>
         </div>
         <div className="ab-hero-band">
           <figure className="ab-tile ab-tile-photo">
@@ -59,8 +58,8 @@ export default function About() {
       <Reveal as="div" className="ab-mission-intro ab-reveal">
         <p className="section-eyebrow">Who We Are</p>
         <h2 id="mission-title">
-          <span className="text-dark">We believe marketing isn’t about selling, it’s about connecting. Our team blends strategy, design and data to build campaigns people actually care about.</span>
-          <span className="text-muted">Every project starts with listening, and ends with results you can measure.</span>
+          <span className="text-dark">We help ambitious businesses find clarity, stand apart and grow. </span>
+          <span className="text-muted">Our work combines strategic thinking with creative execution, shaped around meaningful business outcomes.</span>
         </h2>
       </Reveal>
       <div className="ab-mission-cards">
@@ -80,9 +79,9 @@ export default function About() {
     <section className="ab-stats" aria-labelledby="stats-title">
       <Reveal as="div" delay={210} className="ab-section-head ab-reveal">
         <h2 id="stats-title">
-          Proof in
+          Built for
           <br />
-          the Numbers
+          lasting growth
         </h2>
         <p>
           Strategy, creativity, and growth -
@@ -93,27 +92,27 @@ export default function About() {
       <div className="ab-stats-grid">
         <Reveal as="article" className="number-card number-card-primary ab-reveal">
           <div className="number-value">
-            <CountUp target={100} suffix="+" />
+            <strong>Brand</strong>
           </div>
-          <p>Esteemed clients and partners who trust us with their brand.</p>
+          <p>Positioning and identity that make your business distinctive.</p>
         </Reveal>
         <Reveal as="article" delay={70} className="number-card number-card-light ab-reveal">
           <div className="number-value">
-            <CountUp target={98} suffix="%" />
+            <strong>Digital</strong>
           </div>
-          <p>Campaigns that have achieved their success targets.</p>
+          <p>Websites and experiences designed around your audience.</p>
         </Reveal>
         <Reveal as="article" delay={140} className="number-card number-card-dark ab-reveal">
           <div className="number-value">
-            <CountUp target={20} suffix="+" />
+            <strong>Content</strong>
           </div>
-          <p>Global enterprises driving innovation with us.</p>
+          <p>Stories, design and video that connect with customers.</p>
         </Reveal>
         <Reveal as="article" delay={210} className="number-card ab-card-purple ab-reveal">
           <div className="number-value">
-            <CountUp target={500} suffix="k" />
+            <strong>Growth</strong>
           </div>
-          <p>Users reached through the campaigns we have launched.</p>
+          <p>Marketing and measurement focused on business goals.</p>
         </Reveal>
       </div>
     </section>
@@ -153,40 +152,40 @@ export default function About() {
 
     <section className="ab-journey" aria-labelledby="journey-title">
       <Reveal as="div" delay={70} className="ab-journey-head ab-reveal">
-        <p className="ab-kicker">Our Journey</p>
+        <p className="ab-kicker">Our Process</p>
         <h2 id="journey-title">
-          How we got
+          How we
           <br />
-          here
+          work
         </h2>
       </Reveal>
       <ol className="ab-timeline">
         <Reveal as="li" delay={140} className="ab-timeline-item ab-reveal">
-          <span className="ab-year">2019</span>
+          <span className="ab-year">01</span>
           <div>
-            <h3>29th Media is founded</h3>
-            <p>A small team with a simple idea: marketing works best when it feels like a conversation.</p>
+            <h3>Decode</h3>
+            <p>Understand the market, audience and opportunities for your brand.</p>
           </div>
         </Reveal>
         <Reveal as="li" delay={210} className="ab-timeline-item ab-reveal">
-          <span className="ab-year">2021</span>
+          <span className="ab-year">02</span>
           <div>
-            <h3>First global clients</h3>
-            <p>We opened our doors to international brands and built the processes to serve them well.</p>
+            <h3>Design</h3>
+            <p>Develop the strategy and creative direction for your goals.</p>
           </div>
         </Reveal>
         <Reveal as="li" className="ab-timeline-item ab-reveal">
-          <span className="ab-year">2023</span>
+          <span className="ab-year">03</span>
           <div>
-            <h3>Automation and analytics</h3>
-            <p>We added marketing automation and real-time reporting to every plan.</p>
+            <h3>Deploy</h3>
+            <p>Bring the work to life across the right channels.</p>
           </div>
         </Reveal>
         <Reveal as="li" delay={70} className="ab-timeline-item ab-reveal">
-          <span className="ab-year">2025</span>
+          <span className="ab-year">04</span>
           <div>
-            <h3>Half a million users reached</h3>
-            <p>Today we run campaigns across more than twenty enterprises worldwide.</p>
+            <h3>Dominate</h3>
+            <p>Refine and scale the work as your brand grows.</p>
           </div>
         </Reveal>
       </ol>
@@ -194,33 +193,33 @@ export default function About() {
 
     <section className="ab-team" id="team" aria-labelledby="team-title">
       <Reveal as="div" delay={140} className="ab-team-head ab-reveal">
-        <p className="section-eyebrow">The Team</p>
+        <p className="section-eyebrow">Our Expertise</p>
         <h2 id="team-title">
-          Our bold and
+          Ideas built
           <br className="desktop-break" />
-          {" "}brilliant thinkers
+          {" "}for impact
         </h2>
       </Reveal>
       <div className="ab-team-grid">
         <Reveal as="article" delay={210} className="ab-member ab-reveal">
-          <div className="ab-avatar ab-avatar-1" aria-hidden="true">AO</div>
-          <h3>Ada Okafor</h3>
-          <p>Founder &amp; CEO</p>
+          <div className="ab-avatar ab-avatar-1" aria-hidden="true">01</div>
+          <h3>Brand Strategy</h3>
+          <p>Positioning and identity</p>
         </Reveal>
         <Reveal as="article" className="ab-member ab-reveal">
-          <div className="ab-avatar ab-avatar-2" aria-hidden="true">DB</div>
-          <h3>Daniel Brooks</h3>
-          <p>Head of Strategy</p>
+          <div className="ab-avatar ab-avatar-2" aria-hidden="true">02</div>
+          <h3>Digital Experiences</h3>
+          <p>Design and development</p>
         </Reveal>
         <Reveal as="article" delay={70} className="ab-member ab-reveal">
-          <div className="ab-avatar ab-avatar-3" aria-hidden="true">SM</div>
-          <h3>Sarah Mitchell</h3>
-          <p>Creative Director</p>
+          <div className="ab-avatar ab-avatar-3" aria-hidden="true">03</div>
+          <h3>Content</h3>
+          <p>Creative and video production</p>
         </Reveal>
         <Reveal as="article" delay={140} className="ab-member ab-reveal">
-          <div className="ab-avatar ab-avatar-4" aria-hidden="true">AJ</div>
-          <h3>Amara James</h3>
-          <p>Head of Growth</p>
+          <div className="ab-avatar ab-avatar-4" aria-hidden="true">04</div>
+          <h3>Growth Marketing</h3>
+          <p>Campaigns and measurement</p>
         </Reveal>
       </div>
     </section>

@@ -8,8 +8,6 @@ import WorksSection from './home/WorksSection.jsx';
 import Services from './home/Services.jsx';
 import Approach from './home/Approach.jsx';
 import Pricing from './home/Pricing.jsx';
-import Numbers from './home/Numbers.jsx';
-import Testimonials from './home/Testimonials.jsx';
 import DemoModal from './home/DemoModal.jsx';
 import './Home.css';
 
@@ -65,8 +63,6 @@ export default function Home() {
       <Services />
       <Approach />
       <Pricing />
-      <Numbers />
-      <Testimonials />
       <Footer />
 
       <DemoModal open={demoOpen} onClose={() => setDemoOpen(false)} closeRef={closeButtonRef} />

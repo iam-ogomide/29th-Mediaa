@@ -1,12 +1,13 @@
 import Reveal from '../../components/Reveal.jsx';
+import { Link } from 'react-router-dom';
 export default function AboutSection() {
   return (
     <section className="about-section" id="company" aria-labelledby="about-title">
       <Reveal className="about-intro fade-reveal">
         <p className="section-eyebrow">About 29th Media</p>
         <h2 id="about-title">
-          <span className="text-dark">At 29th Media, we believe marketing isn’t about selling it’s about connecting. We’re a full-service marketing agency built to help brands grow with</span>
-          <span className="text-muted">purpose and data-driven precision. From crafting compelling stories to executing campaigns that convert, we blend strategy to turn attention into action.</span>
+          <span className="text-dark">29th Media helps ambitious brands grow with clarity and purpose. </span>
+          <span className="text-muted">We bring strategy and creative execution together to build distinctive brands and scalable marketing systems.</span>
         </h2>
       </Reveal>
       <div className="about-showcase">
@@ -18,14 +19,14 @@ export default function AboutSection() {
         </Reveal>
         <Reveal className="about-cta fade-reveal" delay={200}>
           <h3>
-            Our Bold and
+            Explore Our
             <br className="desktop-break" />
-            {" "}Brilliant Thinkers
+            {" "}Expertise
           </h3>
-          <a className="button button-primary" href="#works">
+          <Link className="button button-primary" to="/expertise">
             Learn More{" "}
             <span>→</span>
-          </a>
+          </Link>
         </Reveal>
       </div>
     </section>

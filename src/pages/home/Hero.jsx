@@ -8,14 +8,14 @@ export default function Hero({ onWatchDemo, demoButtonRef }) {
       <div className="hero-orbit orbit-two" />
       <a className="announcement" href="#pricing">
         <span>New</span>
-        {" "}No Hidden Pricing{" "}
+        {" "}Explore our content plans{" "}
         <b>→</b>
       </a>
       <HeroRotator variants={[
-        { title: <>Fueling the Next<br className="desktop-break" /> Generation of Brands</>, copy: 'Powering bold ideas with strategy, creativity, and growth.' },
+        { title: <>Build a Brand<br className="desktop-break" /> That Leads</>, copy: 'Strategy and creative execution for ambitious businesses ready to grow.' },
         { title: <>Bold Ideas That<br className="desktop-break" /> Move Your Brand</>, copy: 'We turn sharp strategy and standout creative into results you can measure.' },
         { title: <>Where Creativity<br className="desktop-break" /> Meets Growth</>, copy: 'One partner for branding, content and performance, built around your goals.' },
-        { title: <>Marketing That<br className="desktop-break" /> Makes Brands Stand Out</>, copy: 'Transparent pricing, a dedicated team and campaigns designed to win attention.' },
+        { title: <>Marketing That<br className="desktop-break" /> Makes Brands Stand Out</>, copy: 'Purposeful positioning, content and campaigns designed to earn attention.' },
       ]} />
       <div className="hero-buttons">
         <a className="button button-primary" href="mailto:hello@29thmedia.com">
@@ -43,11 +43,11 @@ export default function Hero({ onWatchDemo, demoButtonRef }) {
           Marketing Team
         </div>
         <article className="client-card stat-card">
-          <strong>100+</strong>
+          <strong>Brand</strong>
           <p>
-            Our Esteemed
+            Positioning
             <br />
-            Clients and Partners
+            and Identity
           </p>
         </article>
         <article className="trust-card stat-card">
@@ -66,13 +66,13 @@ export default function Hero({ onWatchDemo, demoButtonRef }) {
           </div>
         </article>
         <article className="success-card stat-card">
-          <strong>98.5%</strong>
+          <strong>Content</strong>
           <p>
-            Marketing campaigns have
+            Stories and campaigns
             <br />
-            achieved 98% success
+            built for your audience
           </p>
-          <div className="bar-chart" aria-label="Campaign performance chart">
+          <div className="bar-chart" aria-hidden="true">
             <i style={{ '--bar': '65%' }} />
             <i style={{ '--bar': '43%' }} />
             <i className="highlight-bar" style={{ '--bar': '100%' }} />
@@ -80,11 +80,11 @@ export default function Hero({ onWatchDemo, demoButtonRef }) {
           </div>
         </article>
         <article className="global-card stat-card">
-          <strong>20+</strong>
-          <p>Global Enterprise drives innovation</p>
+          <strong>Digital</strong>
+          <p>Experiences built for growth</p>
           <div className="country-tags">
             <span>Nigeria</span>
-            <span>United States</span>
+            <span>Global</span>
           </div>
           <div className="globe-art" aria-hidden="true">
             <div className="globe-latitude lat-one" />

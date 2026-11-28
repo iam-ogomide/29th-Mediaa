@@ -54,7 +54,7 @@ export default function Services() {
           </h3>
           <p>Create and distribute valuable content to attract and engage</p>
         </article>
-        <article className="service-card" tabIndex={0} aria-label="Marketing Automation. Streamline marketing processes and deliver experiences at scale." {...cardProps(1)}>
+        <article className="service-card" tabIndex={0} aria-label="Brand Strategy. Build a clear position and distinctive identity." {...cardProps(1)}>
           <span className="service-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32">
               <path d="M16 4.5 19.2 7l4.1-.2 1.9 3.7 3.5 2.2-.8 4 1.4 3.9-3 2.8-.8 4-4.1.6-3.4 2.3-3.4-2.3-4.1-.6-.8-4-3-2.8 1.4-3.9-.8-4 3.5-2.2 1.9-3.7 4.1.2L16 4.5Z" />
@@ -62,13 +62,13 @@ export default function Services() {
             </svg>
           </span>
           <h3>
-            Marketing
+            Brand
             <br />
-            Automation
+            Strategy
           </h3>
-          <p>Streamline marketing processes and deliver experiences at scale</p>
+          <p>Build a clear position and distinctive identity for your business</p>
         </article>
-        <article className="service-card" tabIndex={0} aria-label="Influencer Marketing. Partner with trusted voices to amplify your brand's reach." {...cardProps(2)}>
+        <article className="service-card" tabIndex={0} aria-label="Social Media Marketing. Connect with audiences across social channels." {...cardProps(2)}>
           <span className="service-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32">
               <rect x="3.5" y="3.5" width="25" height="25" rx="7" />
@@ -76,11 +76,11 @@ export default function Services() {
             </svg>
           </span>
           <h3>
-            Influencer
+            Social Media
             <br />
             Marketing
           </h3>
-          <p>Partner with trusted voices to amplify your brand’s reach</p>
+          <p>Connect with audiences through thoughtful content and campaigns</p>
         </article>
         <article className="service-card" tabIndex={0} aria-label="Email Marketing. Create and distribute valuable content to attract and engage." {...cardProps(3)}>
           <span className="service-icon" aria-hidden="true">

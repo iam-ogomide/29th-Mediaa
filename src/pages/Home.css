@@ -145,6 +145,7 @@
 }
 .works-column { min-width: 0; }
 .works-heading { margin: 0 0 clamp(34px, 3.6vw, 58px); }
+.works-heading > p:last-child { color:#929999; font-size:14px; }
 .works-kicker {
   display: flex;
   align-items: center;
@@ -817,7 +818,7 @@
       line-height: 1.48;
       letter-spacing: -.025em; }
 .pricing-section .plans { display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 17px;
       align-items: stretch; }
 .pricing-section .plan-card { position: relative;
@@ -873,6 +874,7 @@
       margin-right: 5px; }
 .pricing-section .amount { font-size: 32px;
       font-weight: 650; }
+.pricing-section .currency, .pricing-section .amount { font-size: clamp(20px, 2vw, 28px); }
 .pricing-section .period { color: #8b9292;
       font-size: 14px;
       font-weight: 400;
@@ -904,6 +906,7 @@
       font-size: 15px;
       font-weight: 650;
       letter-spacing: -.025em;
+      text-decoration: none;
       cursor: pointer;
       transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
 .pricing-section .cta svg { width: 15px;
@@ -973,6 +976,9 @@
       transition: opacity .25s ease, transform .25s ease; }
 .pricing-section .toast.show { opacity: 1;
       transform: translate(-50%, 0); }
+@media (max-width: 1100px) {
+  .pricing-section .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 900px) {
   .pricing-section { width: min(100% - 40px, 650px); padding-top: 105px; }
   .pricing-section .backdrop-word { top: 55px; font-size: 20vw; }

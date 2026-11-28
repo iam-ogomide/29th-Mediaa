@@ -3,6 +3,7 @@
 /* Nav: mark the current page */
 
 /* Scroll reveal (only active when JS is running, so the page works without it) */
+.ab-stats .number-value strong { font-size: clamp(30px, 3.5vw, 52px); letter-spacing: -.06em; }
 .js .ab-reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
 .js .ab-reveal.is-visible { opacity: 1; transform: none; }
 

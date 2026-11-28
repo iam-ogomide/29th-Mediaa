@@ -88,16 +88,16 @@ export default function Approach() {
         <article className={`approach-item${open === 3 ? ' is-open' : ''}`}>
           <h3>
             <button type="button" className="approach-trigger" id="approach-trigger-shopify" aria-expanded={open === 3} onClick={() => toggle(3)} aria-controls="approach-panel-shopify">
-              <span>Shopify</span>
+              <span>Social Media</span>
               <span className="approach-chevron" aria-hidden="true">›</span>
             </button>
           </h3>
           <div className="approach-panel" id="approach-panel-shopify" role="region" aria-labelledby="approach-trigger-shopify">
             <div className="approach-panel-inner">
-              <p>Launch and grow your online store with a streamlined shopping experience designed to make browsing and buying feel effortless.</p>
+              <p>Reach your audience with consistent content, community management and campaigns designed around your goals.</p>
               <div className="approach-visual shopify-visual">
                 <span className="shopify-bag">S</span>
-                <span className="visual-caption">Your store, made simple</span>
+                <span className="visual-caption">Connect with your audience</span>
               </div>
             </div>
           </div>

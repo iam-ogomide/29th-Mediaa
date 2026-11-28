@@ -74,10 +74,10 @@ Upload the `dist/` folder after `npm run build`.
 
 ## 6. Things to replace before launch
 
-- `hello@29thmedia.com` is a placeholder email (Contact page, footer).
+- `hello@29thmedia.com` is the contact email published on the existing site.
 - Contact form: `sendMessage()` in `src/pages/Contact.jsx` only logs to the console. Wire it to your backend, Formspree or EmailJS.
 - Newsletter form in `Footer.jsx` shows a thank-you but doesn't save anything.
-- Blog posts, FAQs, services and testimonial names are sample content in `src/data/`.
+- Blog posts in `src/data/posts.js` are sample content. Review generated copy and verify package prices against the current published offer before launch.
 - Blog and home images load from Unsplash. Swap for your own.
 - The footer credit line comes from the footer template.
 "# 29th-Mediaa" 

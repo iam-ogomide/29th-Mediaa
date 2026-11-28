@@ -7,8 +7,8 @@ import Reveal from '../components/Reveal.jsx';
 import usePageTitle from '../hooks/usePageTitle.js';
 import './Contact.css';
 
-const SERVICES = ['Content Marketing', 'Marketing Automation', 'Influencer Marketing', 'Email Marketing', 'Brand Identity', 'Websites', 'SEO'];
-const BUDGETS = ['Under $799', '$799 – $999', '$1,000 – $2,500', '$2,500+', 'Not sure yet'];
+const SERVICES = ['Brand Strategy', 'Brand Identity', 'Web Development', 'Content and Video Production', 'Social Media', 'Email Marketing', 'Paid Advertising', 'Printing and Brand Materials'];
+const BUDGETS = ['Under ₦150,000', '₦150,000 – ₦249,999', '₦250,000 – ₦379,999', '₦380,000 – ₦579,999', '₦580,000+', 'Not sure yet'];
 const FAQS = [
   { q: 'How quickly will you reply?', a: 'We reply to every message within one business day, usually much sooner.' },
   { q: 'Do you work with small teams?', a: 'Yes. Our plans start with essential tools and expert guidance for early-stage brands, and scale up to custom enterprise work.' },
@@ -124,11 +124,11 @@ export default function Contact() {
               </li>
               <li>
                 <span className="ct-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg></span>
-                <div><span className="ct-info-label">Hours</span><span>Mon – Fri, 9am – 6pm</span></div>
+                <div><span className="ct-info-label">Phone</span><a href="tel:+2349014791801">+234 901 479 1801</a></div>
               </li>
               <li>
                 <span className="ct-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-10.8a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21Z" /><circle cx="12" cy="10" r="2.3" /></svg></span>
-                <div><span className="ct-info-label">Where we work</span><span>Remote-first, serving clients worldwide</span></div>
+                <div><span className="ct-info-label">Office</span><span>19 Fola Osibo, Off Adebayo Doherty, Lekki Phase 1</span></div>
               </li>
             </ul>
             <div className="ct-response">

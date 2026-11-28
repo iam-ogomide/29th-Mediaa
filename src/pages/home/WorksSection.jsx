@@ -12,30 +12,31 @@ export default function WorksSection() {
               {" "}Approach
             </p>
             <h2 id="works-title">
-              Take A Look At
+              Explore
               <br />
-              Our Recent Work
+              Our Creative Approach
             </h2>
+            <p>Illustrative examples of our creative services.</p>
           </Reveal>
           <Reveal as="article" className="project-card project-product fade-reveal">
-            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Enquiry%20about%20the%20product%20branding%20project" aria-label="Enquire about the product branding project">
+            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Product%20branding%20enquiry" aria-label="Enquire about product branding">
               <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1100&q=85" alt="Minimal premium bottle product photography" loading="lazy" />
               <span className="visual-shade" />
               <span className="project-product-mark">A</span>
             </a>
             <p className="project-meta">
-              <span>2024</span>
+              <span>Branding</span>
               <i />
-              <span>Cary Neville</span>
+              <span>Product</span>
             </p>
             <h3>
-              A Workplace Consultancy Creating
+              Building Distinctive
               <br className="wide-break" />
-              {" "}Inspiring Environments
+              {" "}Product Identities
             </h3>
           </Reveal>
           <Reveal as="article" className="project-card project-app fade-reveal">
-            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Enquiry%20about%20the%20mobile%20app%20project" aria-label="Enquire about the mobile app project">
+            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Digital%20design%20enquiry" aria-label="Enquire about digital design">
               <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9?auto=format&fit=crop&w=1100&q=85" alt="Smartphone displaying a modern mobile application" loading="lazy" />
               <span className="visual-shade" />
               <span className="phone-caption">
@@ -45,20 +46,20 @@ export default function WorksSection() {
               </span>
             </a>
             <p className="project-meta">
-              <span>2024</span>
+              <span>Digital</span>
               <i />
-              <span>Cary Neville</span>
+              <span>Mobile</span>
             </p>
             <h3>
-              A Workplace Consultancy Creating
+              Digital Experiences
               <br className="wide-break" />
-              {" "}Inspiring Environments
+              {" "}Designed for People
             </h3>
           </Reveal>
         </div>
         <div className="works-column works-column-right">
           <Reveal as="article" className="project-card project-identity fade-reveal">
-            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Enquiry%20about%20the%20brand%20identity%20project" aria-label="Enquire about the brand identity project">
+            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Brand%20identity%20enquiry" aria-label="Enquire about brand identity">
               <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1100&q=85" alt="Contemporary workspace and architectural brand environment" loading="lazy" />
               <span className="visual-shade" />
               <span className="pap-mark">
@@ -67,18 +68,18 @@ export default function WorksSection() {
               </span>
             </a>
             <p className="project-meta">
-              <span>2024</span>
+              <span>Branding</span>
               <i />
-              <span>Cary Neville</span>
+              <span>Identity</span>
             </p>
             <h3>
-              A Workplace Consultancy Creating
+              Creative Identity
               <br className="wide-break" />
-              {" "}Inspiring Environments
+              {" "}Across Touchpoints
             </h3>
           </Reveal>
           <Reveal as="article" className="project-card project-architecture fade-reveal">
-            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Enquiry%20about%20the%20architecture%20campaign" aria-label="Enquire about the architecture campaign project">
+            <a className="project-visual" href="mailto:hello@29thmedia.com?subject=Campaign%20enquiry" aria-label="Enquire about creative campaigns">
               <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1100&q=85" alt="Bold modern architecture with geometric forms" loading="lazy" />
               <span className="visual-shade" />
               <span className="tac-poster">
@@ -93,20 +94,20 @@ export default function WorksSection() {
               </span>
             </a>
             <p className="project-meta">
-              <span>2024</span>
+              <span>Campaign</span>
               <i />
-              <span>Cary Neville</span>
+              <span>Creative</span>
             </p>
             <h3>
-              A Workplace Consultancy Creating
+              Campaigns That
               <br className="wide-break" />
-              {" "}Inspiring Environments
+              {" "}Bring Ideas to Life
             </h3>
           </Reveal>
           <Reveal className="works-footer fade-reveal">
             <p>We strive to develop real-world web solutions that are ideal for small to large projects with bespoke project requirements.</p>
-            <a className="more-projects" href="mailto:hello@29thmedia.com?subject=Show%20me%20more%2029th%20Media%20projects">
-              More Projects{" "}
+            <a className="more-projects" href="mailto:hello@29thmedia.com?subject=Creative%20services%20enquiry">
+              Discuss Your Project{" "}
               <span aria-hidden="true">⊙</span>
             </a>
           </Reveal>

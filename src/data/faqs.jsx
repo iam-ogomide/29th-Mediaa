@@ -56,9 +56,9 @@ export const FAQ_CATEGORIES = [
     id: "pricing",
     title: "Pricing & Plans",
     items: [
-      { q: "How are your plans priced?", plain: "We offer three monthly plans: Beginners at $799, Professional at $999 and Enterprise at $1035. Each lists exactly what is included. See the pricing section for the full breakdown.", a: (<>We offer three monthly plans: Beginners at $799, Professional at $999 and Enterprise at $1035. Each lists exactly what is included. See the <Link to="/#pricing">pricing section</Link> for the full breakdown.</>) },
-      { q: "Is there a minimum contract period?", a: "Plans run month to month. Marketing takes a few months to build momentum, so we suggest committing to at least three months, but we will never hold you to a contract that is not delivering value." },
-      { q: "Are there costs beyond the plan fee?", a: "Possibly. Money you spend on advertising platforms, printing and third-party assets such as stock images or licensed music is separate from your plan. We tell you about any extra costs upfront, before anything is spent." },
+      { q: "How are your plans priced?", plain: "Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦580,000. See the pricing section for details.", a: (<>Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦580,000. See the <Link to="/#pricing">pricing section</Link> for details.</>) },
+      { q: "Is there a minimum contract period?", a: "Our content packages are monthly retainers. Contact us to discuss the terms for your project." },
+      { q: "Are there costs beyond the plan fee?", a: "Advertising spend and on-location video shoot logistics are billed separately. Contact us to discuss any additional project requirements." },
     ],
   },
   {
@@ -76,7 +76,7 @@ export const FAQ_CATEGORIES = [
       { q: "What is the difference between UI and UX design?", a: "UI is how a site looks: layout, colours and type. UX is how it works and feels to use. A great website needs both, so we design them together." },
       { q: "What makes a website turn visitors into customers?", a: "A clear promise, one obvious call to action, fast loading, a smooth mobile experience, social proof and trust signals, and easy ways to get in touch." },
       { q: "What does SEO involve?", a: "SEO helps the right people find you in search. It covers technical health, the words your customers use, useful content and links from other sites. It takes time, but the traffic it builds is lasting." },
-      { q: "Can you build and grow my online store?", a: "Yes. We launch and grow online stores, including on Shopify, with a streamlined shopping experience that makes browsing and buying feel effortless." },
+      { q: "Can you help with my business website?", a: "Our web development team can help you create a digital experience for your business. Contact us to discuss your requirements." },
     ],
   },
   {
@@ -85,9 +85,9 @@ export const FAQ_CATEGORIES = [
     items: [
       { q: "What makes 29th Media different from other agencies?", a: "We act like part of your team, not a distant vendor. You get proactive communication, honest reporting and a full-service offer that covers strategy, brand, content, campaigns and growth under one roof." },
       { q: "How does the process work?", a: "It starts with a discovery call to understand your goals. Then we send a proposal, onboard you, run the work and review performance together on a regular schedule." },
-      { q: "Do I own the work you create?", a: "Yes. Once payment is complete, the creative work and content made for you belong to you, and we hand over the final files, including source files where they apply." },
+      { q: "Do I own the work you create?", a: "Ownership and handover terms depend on the project. Please discuss these with our team before work begins." },
       { q: "Do you work with businesses anywhere in the world?", a: "Yes. Most of our work is delivered remotely, so we work with clients around the world. For video or print work, we plan logistics around your project." },
-      { q: "How are results measured and reported?", a: "Every plan includes reporting: a simple monthly report on Beginners, weekly and monthly analytics on Professional, and real-time dashboards with a designated account manager on Enterprise." },
+      { q: "How are results measured and reported?", a: "Grow, Scale and Dominate include monthly performance reporting. Contact us to discuss reporting for a tailored project." },
       { q: "Can I change my plan later?", a: "Yes. Plans are designed as a growth path, so you can move up as your needs grow without starting from scratch." },
       { q: "What do you need from me to get started?", a: "A short overview of your business, your goals, your target audience, any brand assets you already have, access to the relevant accounts and a few competitors you admire. We help fill in the gaps." },
     ],
