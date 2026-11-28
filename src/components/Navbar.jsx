@@ -6,7 +6,7 @@ const LINKS = [
   { to: '/', label: 'Home', end: true },
   { to: '/about', label: 'About' },
   { to: '/expertise', label: 'Expertise' },
-  { to: '/faq', label: 'FAQs' },
+  { to: '/resources', label: 'Resources' },
   { to: '/blog', label: 'Blog' },
 ];
 

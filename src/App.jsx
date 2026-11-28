@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Expertise from './pages/Expertise.jsx';
 import Faq from './pages/Faq.jsx';
+import Resources from './pages/Resources.jsx';
 import Blog from './pages/Blog.jsx';
 import Contact from './pages/Contact.jsx';
 import Loader from './components/Loader.jsx';
@@ -39,6 +40,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/expertise" element={<Expertise />} />
         <Route path="/faq" element={<Faq />} />
+        <Route path="/resources" element={<Resources />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<Navigate to="/" replace />} />
