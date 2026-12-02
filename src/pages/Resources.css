@@ -22,6 +22,7 @@
 .rs-side li button.is-active { background: var(--accent); color: #101510; }
 
 .rs-result { margin: 0 0 18px; color: #858b8b; font-size: 14px; }
+.rs-availability { margin: -8px 0 20px; color: #666c6c; font-size: 14px; line-height: 1.5; }
 .rs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
 .rs-card { display: flex; flex-direction: column; padding: 26px; border-radius: 22px; background: #f3f3f1; transition: background .3s ease, color .3s ease, transform .3s ease; }
 .rs-card:hover { background: #101515; color: #f7f8f7; transform: translateY(-4px); }
@@ -32,10 +33,25 @@
 .rs-card p { margin: 0 0 24px; color: #666c6c; line-height: 1.55; font-size: 15px; }
 .rs-card:hover p { color: #a3abaa; }
 .rs-card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; color: #858b8b; }
-.rs-card-foot a { color: inherit; font-weight: 600; font-size: 15px; }
-.rs-card:hover .rs-card-foot a { color: var(--accent); }
+.rs-card-foot button { padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; font-size: 15px; text-decoration: underline; cursor: pointer; }
+.rs-card:hover .rs-card-foot button { color: var(--accent); }
+.rs-card-foot button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .rs-empty { padding: 48px 28px; border-radius: 22px; background: #f3f3f1; text-align: center; }
 .rs-empty p { margin: 0 0 24px; color: #777; }
+
+.rs-dialog { width: min(100% - 32px, 480px); max-height: calc(100% - 32px); padding: 0; border: 1px solid rgba(255,255,255,.1); border-radius: 22px; background: #111717; color: #f7f8f7; }
+.rs-dialog::backdrop { background: rgba(0,0,0,.75); }
+.rs-dialog-content { position: relative; padding: clamp(26px, 5vw, 40px); }
+.rs-dialog-close { position: absolute; top: 20px; right: 22px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #252b2b; color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.rs-dialog-kicker { margin: 0 45px 14px 0; color: var(--accent); font-size: 13px; font-weight: 600; }
+.rs-dialog h2 { margin: 0 0 10px; font-size: clamp(30px, 5vw, 40px); line-height: 1.1; letter-spacing: -.05em; }
+.rs-dialog-resource { margin: 0 0 26px; color: #aab1b0; line-height: 1.5; }
+.rs-dialog form { display: grid; gap: 10px; }
+.rs-dialog label { margin-top: 6px; font-size: 14px; font-weight: 600; }
+.rs-dialog input { width: 100%; height: 48px; padding: 0 14px; border: 1px solid rgba(255,255,255,.2); border-radius: 10px; background: #1a2020; color: #fff; font: inherit; }
+.rs-dialog form p { margin: 8px 0; color: #aab1b0; font-size: 13px; line-height: 1.5; }
+.rs-dialog-submit { min-height: 48px; padding: 0 16px; border: 0; border-radius: 10px; background: #4a433a; color: #d3c9bd; font: inherit; font-weight: 600; cursor: not-allowed; }
+.rs-dialog button:focus-visible, .rs-dialog input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 @media (max-width: 900px) {
   .rs-layout { grid-template-columns: 1fr; }

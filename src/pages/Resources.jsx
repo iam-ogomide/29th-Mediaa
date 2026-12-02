@@ -1,5 +1,4 @@
-import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import HeroRotator from '../components/HeroRotator.jsx';
@@ -16,6 +15,16 @@ export default function Resources() {
   const [type, setType] = useState('All');
   const [category, setCategory] = useState('All');
   const [sort, setSort] = useState('newest');
+  const [selectedResource, setSelectedResource] = useState(null);
+  const dialogRef = useRef(null);
+  const nameRef = useRef(null);
+
+  useEffect(() => {
+    if (selectedResource && !dialogRef.current.open) {
+      dialogRef.current.showModal();
+      nameRef.current?.focus();
+    }
+  }, [selectedResource]);
 
   const items = useMemo(() => RESOURCES
     .filter((r) => (type === 'All' || r.type === type) && (category === 'All' || r.category === category))
@@ -39,7 +48,7 @@ export default function Resources() {
           <span className="rs-badge">Resources</span>
           <HeroRotator variants={[
             { title: <>Marketing resources,<br className="desktop-break" /> all in one place</>, copy: 'Explore practical guidance on branding, content and growth from the 29th Media team.' },
-            { title: <>Learn it. Use it.<br className="desktop-break" /> Grow with it.</>, copy: 'Guides, templates and reports you can put to work in your business today.' },
+            { title: <>Learn it. Use it.<br className="desktop-break" /> Grow with it.</>, copy: 'Explore upcoming guides, templates and reports for your business.' },
             { title: <>Ideas that move<br className="desktop-break" /> your brand forward</>, copy: 'Browse by type or topic and find what fits where you are right now.' },
             { title: <>Smarter marketing<br className="desktop-break" /> starts here</>, copy: 'Clear, actionable resources without the jargon.' },
           ]} />
@@ -87,6 +96,7 @@ export default function Resources() {
 
           <div className="rs-main">
             <p className="rs-result" role="status" aria-live="polite">{items.length} {items.length === 1 ? 'resource' : 'resources'}</p>
+            <p className="rs-availability">Resources are coming soon and are not yet available to download.</p>
             <div className="rs-grid">
               {items.map((r, i) => (
                 <Reveal as="article" className="rs-card fade-reveal" delay={(i % 3) * 70} key={r.id}>
@@ -98,7 +108,7 @@ export default function Resources() {
                   <p>{r.desc}</p>
                   <div className="rs-card-foot">
                     <span>{formatDate(r.date)} · {r.read}</span>
-                    <Link to="/contact" aria-label={`Request ${r.title}`}>Get it <span aria-hidden="true">→</span></Link>
+                    <button type="button" aria-label={`Get ${r.title}`} onClick={() => setSelectedResource(r)}>Get it <span aria-hidden="true">→</span></button>
                   </div>
                 </Reveal>
               ))}
@@ -113,6 +123,38 @@ export default function Resources() {
           </div>
         </div>
       </section>
+
+      <dialog
+        className="rs-dialog"
+        ref={dialogRef}
+        aria-labelledby="rs-dialog-title"
+        aria-describedby="rs-dialog-note"
+        onClose={() => setSelectedResource(null)}
+        onKeyDown={(event) => {
+          if (event.key === 'Escape') {
+            event.preventDefault();
+            dialogRef.current.close();
+          }
+        }}
+        onClick={(event) => { if (event.target === event.currentTarget) dialogRef.current.close(); }}
+      >
+        {selectedResource && (
+          <div className="rs-dialog-content">
+            <button className="rs-dialog-close" type="button" aria-label="Close resource dialog" onClick={() => dialogRef.current.close()}>×</button>
+            <p className="rs-dialog-kicker">29th Media resources</p>
+            <h2 id="rs-dialog-title">Get your resource</h2>
+            <p className="rs-dialog-resource">{selectedResource.title}</p>
+            <form onSubmit={(event) => event.preventDefault()}>
+              <label htmlFor="rs-name">Name</label>
+              <input ref={nameRef} id="rs-name" name="name" type="text" autoComplete="name" required />
+              <label htmlFor="rs-email">Email address</label>
+              <input id="rs-email" name="email" type="email" autoComplete="email" required />
+              <p id="rs-dialog-note">This resource is coming soon. Downloads and form submission are not available yet, so your details will not be saved.</p>
+              <button className="rs-dialog-submit" type="submit" disabled>Download unavailable</button>
+            </form>
+          </div>
+        )}
+      </dialog>
 
       <Footer />
     </>
