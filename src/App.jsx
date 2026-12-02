@@ -7,6 +7,7 @@ import Faq from './pages/Faq.jsx';
 import Resources from './pages/Resources.jsx';
 import Blog from './pages/Blog.jsx';
 import Contact from './pages/Contact.jsx';
+import Pricing from './pages/Pricing.jsx';
 import Loader from './components/Loader.jsx';
 
 // Scrolls to the top on a new page, or to the element named in the URL hash (e.g. /#pricing).
@@ -43,6 +44,7 @@ export default function App() {
         <Route path="/resources" element={<Resources />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/pricing" element={<Pricing />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       <div className="whatsapp-icon" aria-hidden="true">

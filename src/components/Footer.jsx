@@ -135,29 +135,35 @@ export default function Footer() {
 
       <div className="footer-main">
         <div className="footer-content">
-          <section className="newsletter">
-            <h2>Sign up for our<br />newsletter today.</h2>
-            <form className="newsletter-form" onSubmit={handleSubmit} noValidate>
-              <input
-                ref={inputRef}
-                type="email"
-                placeholder="Your email"
-                aria-label="Your email address"
-                required
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-              />
-              <button type="submit">Subscribe</button>
-            </form>
-            <p
-              className="newsletter-note"
-              role="status"
-              aria-live="polite"
-              style={thanks ? { color: 'var(--accent)' } : undefined}
-            >
-              {thanks ? 'Thanks for subscribing!' : DEFAULT_NOTE}
-            </p>
-          </section>
+          <div className="footer-intro">
+            <Link className="footer-logo" to="/" aria-label="29th Media home">
+              <img src="/logo.png" alt="29th Media" />
+            </Link>
+            <p className="footer-description">We help ambitious brands grow through strategy, creativity and meaningful digital experiences.</p>
+            <section className="newsletter">
+              <h2>Sign up for our<br />newsletter today.</h2>
+              <form className="newsletter-form" onSubmit={handleSubmit} noValidate>
+                <input
+                  ref={inputRef}
+                  type="email"
+                  placeholder="Your email"
+                  aria-label="Your email address"
+                  required
+                  value={email}
+                  onChange={(event) => setEmail(event.target.value)}
+                />
+                <button type="submit">Subscribe</button>
+              </form>
+              <p
+                className="newsletter-note"
+                role="status"
+                aria-live="polite"
+                style={thanks ? { color: 'var(--accent)' } : undefined}
+              >
+                {thanks ? 'Thanks for subscribing!' : DEFAULT_NOTE}
+              </p>
+            </section>
+          </div>
 
           <nav className="footer-column" aria-label="Main pages">
             <h3>Main Pages</h3>
@@ -167,7 +173,7 @@ export default function Footer() {
               <li><Link to="/#works">Works</Link></li>
               <li><Link to="/#services">Services</Link></li>
               <li><Link to="/expertise">Expertise</Link></li>
-              <li><Link to="/#pricing">Pricing</Link></li>
+              <li><Link to="/pricing">Pricing</Link></li>
               {/* <li><Link to="/blog">Resources</Link></li> */}
               
             </ul>

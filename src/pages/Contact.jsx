@@ -13,7 +13,7 @@ const FAQS = [
   { q: 'How quickly will you reply?', a: 'We reply to every message within one business day, usually much sooner.' },
   { q: 'Do you work with small teams?', a: 'Yes. Our plans start with essential tools and expert guidance for early-stage brands, and scale up to custom enterprise work.' },
   { q: 'What happens after I send a message?', a: 'We read your brief, reply with a few questions, and book a short call. After that you get a clear proposal with scope and pricing.' },
-  { q: 'Is there any hidden pricing?', a: <>No. Every plan lists exactly what is included. See the <Link to="/#pricing">pricing section</Link> for details.</> },
+  { q: 'Is there any hidden pricing?', a: <>No. Every plan lists exactly what is included. See the <Link to="/pricing">pricing page</Link> for details.</> },
 ];
 
 // Replace this with a real request (your backend, Formspree, EmailJS, etc.) when you are ready to receive messages.

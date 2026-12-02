@@ -103,7 +103,7 @@ export default function Expertise() {
           <p className="ex-kicker">Our Approach</p>
           <h2 id="ex-approach-title">Build a system,<br />not just campaigns</h2>
           <p>One-off campaigns fade. We connect brand, website, content and ads into one working system that keeps bringing in the right customers.</p>
-          <Link className="button button-primary" to="/#pricing">See Pricing <span aria-hidden="true">→</span></Link>
+          <Link className="button button-primary" to="/pricing">See Pricing <span aria-hidden="true">→</span></Link>
         </Reveal>
         <ol className="ex-steps">
           {STEPS.map((step, i) => (

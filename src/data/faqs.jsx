@@ -56,7 +56,7 @@ export const FAQ_CATEGORIES = [
     id: "pricing",
     title: "Pricing & Plans",
     items: [
-      { q: "How are your plans priced?", plain: "Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦580,000. See the pricing section for details.", a: (<>Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦580,000. See the <Link to="/#pricing">pricing section</Link> for details.</>) },
+      { q: "How are your plans priced?", plain: "Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦480,000. See the pricing section for details.", a: (<>Our monthly content plans are Spark at ₦150,000, Grow at ₦250,000, Scale at ₦380,000 and Dominate at ₦480,000. See the <Link to="/#pricing">pricing section</Link> for details.</>) },
       { q: "Is there a minimum contract period?", a: "Our content packages are monthly retainers. Contact us to discuss the terms for your project." },
       { q: "Are there costs beyond the plan fee?", a: "Advertising spend and on-location video shoot logistics are billed separately. Contact us to discuss any additional project requirements." },
     ],

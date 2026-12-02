@@ -91,6 +91,15 @@
   column-gap: clamp(28px, 4.2vw, 70px);
   align-items: start;
 }
+.footer-intro { max-width: 320px; }
+.footer-logo { display: inline-block; }
+.footer-logo img { display: block; width: auto; height: 66px; }
+.footer-description {
+  margin: 14px 0 32px;
+  color: #aab1b0;
+  font-size: 15px;
+  line-height: 1.5;
+}
 .newsletter { max-width: 320px; }
 .newsletter h2 {
   max-width: 310px;
@@ -292,7 +301,7 @@
       row-gap: 42px;
       column-gap: 30px;
     }
-  .newsletter { grid-column: 1 / -1; max-width: 360px; }
+  .footer-intro { grid-column: 1 / -1; max-width: 360px; }
   .newsletter h2 { max-width: 330px; }
   .footer-column h3 { margin-bottom: 20px; }
   .footer-column ul { gap: 13px; }
